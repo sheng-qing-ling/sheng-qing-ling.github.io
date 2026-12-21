@@ -97,3 +97,25 @@ body::before {
 ) {
     border-radius: 1.5rem;
 }
+
+/* 文章正文里的折叠块：去掉浏览器默认的小三角 */
+.article-content details > summary {
+    display: inline-block;
+    list-style: none;
+    background-color: #000;
+    color: #000;
+    transition: color 0.2s ease;
+}
+
+.article-content details > summary:hover,
+.article-content details > summary:focus-visible {
+    color: #fff;
+}
+
+.article-content details > summary::marker {
+    content: "";
+}
+
+.article-content details > summary::-webkit-details-marker {
+    display: none;
+}
