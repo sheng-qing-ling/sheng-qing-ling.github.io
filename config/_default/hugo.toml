@@ -11,7 +11,7 @@ defaultContentLanguage = "zh"
 hasCJKLanguage         = true
 
 # 站点不再使用分类和标签，停止生成 taxonomy / term 页面
-disableKinds = ["taxonomy", "term"]
+disableKinds = ["taxonomy", "term", "section"]
 
 [pagination]
     pagerSize = 3
